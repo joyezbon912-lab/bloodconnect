@@ -1,0 +1,229 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>Blood Connect Uganda</title>
+<style>
+body{font-family:Arial;margin:0;background:#f5f5f5;color:black}
+header{background:#b30000;color:white;text-align:center;padding:20px}
+header h1{margin:5px}
+nav{background:#800000;text-align:center;padding:12px}
+nav a{color:white;text-decoration:none;margin:8px}
+section{padding:20px;max-width:900px;margin:auto}
+.hero{text-align:center;background:#ffe5e5;padding:40px 20px}
+.hero h2{font-size:28px}
+h2{color:#b30000}
+h3{color:#e48181}
+.card,.info{background:white;padding:18px;margin:12px 0;border-radius:6px}
+.card{box-shadow:0 2px 5px #ccc}
+.info{background:#fff0f0}
+form{background:white;padding:20px;margin:12px 0;border-radius:6px}
+label{display:block;margin-top:8px;font-weight:bold}
+input,select,textarea{width:100%;padding:9px;margin:6px 0;box-sizing:border-box}
+textarea{height:90px}
+button{background:#b30000;color:white;border:0;padding:10px 20px;margin-top:8px;cursor:pointer}
+button:hover{background:#ca1010}
+footer{background:#222;color:white;text-align:center;padding:20px}
+.logo{
+  height: 70px;
+  margin-bottom: 8px;
+}
+.hero{
+  position: relative;
+  text-align: center;
+  padding: 80px 20px;
+  background-image: linear-gradient(rgba(0,0,0,0.65), rgba(0,0,0,0.65)), url('images/hero.png');
+  background-size: cover;
+  background-position: center;
+  background-repeat: no-repeat;
+  color: white;
+}
+</style>
+</head>
+<body>
+
+<header>
+<img src="images/logo.png" alt="Blood Connect Uganda Logo" class="logo">
+<h1>🩸 Blood Connect Uganda</h1>
+<p>Connecting Blood. Saving Lives.</p>
+</header>
+
+<nav>
+<a href="#home">Home</a>
+<a href="#about">About</a>
+<a href="#donor">Donor</a>
+<a href="#request">Request</a>
+<a href="#find">Find Blood</a>
+<a href="#events">Events</a>
+<a href="#contact">Contact</a>
+</nav>
+
+<section class="hero" id="home">
+<h2>Welcome to Blood Connect</h2>
+<p>Connecting blood donors, hospitals, blood banks and patients in Uganda.</p>
+<p>Our goal is to make finding blood faster and easier.</p>
+<button>Save a Life Today</button>
+</section>
+
+<section id="about">
+<h2>About Blood Connect</h2>
+<p>Blood Connect helps connect blood donors with people who need blood.</p>
+<div class="card">
+<h3>Our Mission</h3>
+<p>To reduce blood shortages and make blood requests faster and easier.</p>
+</div>
+<div class="card">
+<h3>Our Vision</h3>
+<p>To create a Uganda where patients can easily find blood during emergencies.</p>
+</div>
+</section>
+
+<section>
+<h2>How It Works</h2>
+<div class="card">
+<h3>1. Register</h3>
+<p>Blood donors register their information on the website.</p>
+</div>
+<div class="card">
+<h3>2. Find Blood</h3>
+<p>Users can search for available blood and possible donors.</p>
+</div>
+<div class="card">
+<h3>3. Request Blood</h3>
+<p>Patients or hospitals can submit a blood request.</p>
+</div>
+<div class="card">
+<h3>4. Connect</h3>
+<p>Donors, hospitals and blood banks can communicate.</p>
+</div>
+</section>
+
+<section id="donor">
+<h2>Become a Blood Donor</h2>
+<p>Register as a voluntary blood donor and help save lives.</p>
+<form>
+<label>Full Name</label>
+<input type="text" placeholder="Enter your name">
+<label>Phone Number</label>
+<input type="tel" placeholder="Enter phone number">
+<label>Blood Type</label>
+<select>
+<option>Select Blood Type</option>
+<option>A+</option><option>A-</option>
+<option>B+</option><option>B-</option>
+<option>AB+</option><option>AB-</option>
+<option>O+</option><option>O-</option>
+</select>
+<label>Location</label>
+<input type="text" placeholder="Enter your location">
+<label>Date of Birth</label>
+<input type="date">
+<button type="submit">Register as Donor</button>
+</form>
+</section>
+
+<section id="request">
+<h2>Request Blood</h2>
+<p>Hospitals and patients can use this form to request blood.</p>
+<form>
+<label>Patient Name</label>
+<input type="text" placeholder="Patient name">
+<label>Blood Type Needed</label>
+<select>
+<option>Select Blood Type</option>
+<option>A+</option><option>A-</option>
+<option>B+</option><option>B-</option>
+<option>AB+</option><option>AB-</option>
+<option>O+</option><option>O-</option>
+</select>
+<label>Units Needed</label>
+<input type="number" placeholder="Number of units">
+<label>Hospital / Location</label>
+<input type="text" placeholder="Hospital name">
+<label>Urgency</label>
+<select>
+<option>Emergency</option>
+<option>Urgent</option>
+<option>Normal</option>
+</select>
+<label>Phone Number</label>
+<input type="tel" placeholder="Contact number">
+<button type="submit">Submit Request</button>
+</form>
+</section>
+
+<section id="find">
+<h2>Find Blood</h2>
+<div class="card">
+<h3>Blood Donor Directory</h3>
+<p>🩸 O+ — Kampala</p>
+<p>🩸 A+ — Kampala</p>
+<p>🩸 B+ — Entebbe</p>
+<p>🩸 O- — Jinja</p>
+<p>🩸 AB+ — Kampala</p>
+</div>
+<div class="card">
+<h3>Available Blood Types</h3>
+<p>A+, A-, B+, B-, AB+, AB-, O+, O-</p>
+<p>Contact a hospital or blood bank for blood availability.</p>
+</div>
+</section>
+
+<section id="events">
+<h2>Donation Drives</h2>
+<div class="card">
+<h3>Community Blood Drive</h3>
+<p>Venue: Kampala Community Centre</p>
+<p>Date: 15 August 2026</p>
+</div>
+<div class="card">
+<h3>University Blood Drive</h3>
+<p>Venue: University Campus</p>
+<p>Date: 22 August 2026</p>
+</div>
+<div class="card">
+<h3>Hospital Blood Drive</h3>
+<p>Venue: Main Hospital</p>
+<p>Date: 30 August 2026</p>
+</div>
+</section>
+
+<section>
+<h2>Learn About Blood Donation</h2>
+<div class="info">
+<h3>Why Donate Blood?</h3>
+<p>Donating blood can help save lives during emergencies and treatment.</p>
+</div>
+<div class="info">
+<h3>Donation Process</h3>
+<p>The process includes registration, screening and blood collection.</p>
+</div>
+<div class="info">
+<h3>Who Can Donate?</h3>
+<p>Donors should meet the health and eligibility requirements set by health professionals.</p>
+</div>
+</section>
+
+<section id="contact">
+<h2>Contact Us</h2>
+<form>
+<label>Name</label>
+<input type="text" placeholder="Your name">
+<label>Email</label>
+<input type="email" placeholder="Your email">
+<label>Message</label>
+<textarea placeholder="Write your message"></textarea>
+<button type="submit">Send Message</button>
+</form>
+</section>
+
+<footer>
+<h3>🩸 Blood Connect Uganda</h3>
+<p>Connecting Blood. Saving Lives.</p>
+<p>Uganda</p>
+<p>Email: bloodconnect@example.com</p>
+<p>Phone: +256 700 000 000</p>
+<p>©️ 2026 Blood Connect Uganda</p>
+</footer>
+
+</body>
+</html>
